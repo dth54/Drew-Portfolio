@@ -1,0 +1,19 @@
+:root{
+  --glow:#6ee7ff;
+  --text:#e6eef6;
+}
+html,body{height:100%;margin:0;color:var(--text);font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial}
+/* Zoomed full-page background using local asset */
+body{
+  background-image: linear-gradient(rgba(6,8,12,0.45), rgba(6,8,12,0.45)), url('steve.jpeg');
+  background-size: 160% auto; /* zoom the image */
+  background-position: center 35%;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Intense glow override for text */
+body, body * { color: var(--glow) !important; text-shadow: 0 0 6px rgba(110,231,255,0.98), 0 0 18px rgba(110,231,255,0.80), 0 0 40px rgba(78,235,255,0.35); }
+
+/* Keep hero readable */
+.hero-inner{background:rgba(0,0,0,0.12);backdrop-filter:blur(3px)}
